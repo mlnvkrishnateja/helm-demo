@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  krishna:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-12-18T11:48:37.580986051Z"
+    description: A Helm chart for Kubernetes
+    digest: 4d0a3c6aeabc615613de9f1d0ca2f8295197318a59ef3dd578063ed96c49a7f4
+    name: krishna
+    type: application
+    urls:
+    - krishna-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-12-18T11:48:37.57961268Z"
